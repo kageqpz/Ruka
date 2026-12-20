@@ -1,0 +1,2 @@
+# Ruka
+My personal ai
